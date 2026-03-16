@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Build/Output
+dist/
+out/
+build/
+.next/
+.cache/
+
+# Bun
+.bun/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+mnt/
+*.log
