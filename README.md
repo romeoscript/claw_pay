@@ -1,3 +1,4 @@
+
 # @clawpay/sdk
 
 Stripe-like payments for Solana agents. Every payment routes through Bags, generating fee share for $CLAW holders.
